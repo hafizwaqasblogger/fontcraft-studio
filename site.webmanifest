@@ -1,0 +1,16 @@
+{
+  "name": "FontCraft Studio — Unicode Font Generator",
+  "short_name": "FontCraft",
+  "description": "Free, secure, client-side Unicode font generator, social bio composer, symbol studio, and typography card exporter.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
